@@ -1,0 +1,12 @@
+
+public class hallo_dunia 
+{
+    public static void main(String args[])
+    {
+        System.out.println("Nama : Niam");
+        System.out.println("Gender : laki");
+        System.out.println("Alamat : Pasuruan");
+        System.out.println("Tanggal lahir : 30-09-2006");
+    }
+    
+}
